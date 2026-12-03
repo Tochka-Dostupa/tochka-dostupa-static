@@ -647,7 +647,7 @@
           "id": "317c03c8-9603-4197-a20e-496df876b732",
           "sectionId": "350d8100-a1a8-4a5b-93e8-70ffbd2b5543",
           "key": "lift_width",
-          "title": "Ширина двер�� лифта",
+          "title": "Ширина двери лифта",
           "controlType": "single",
           "required": true,
           "sortOrder": 2,
